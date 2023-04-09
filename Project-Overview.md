@@ -4,6 +4,8 @@ The final project I have chosen involves an independent collection system which 
 
 My main motivation for this project is that I am tired of paying security providers, like ADT, for home security support and storage. Personal storage devices have become increasingly less expensive over the years and there are many cloud providers that also provide cheap data storage. With my experience using embedded systems it seems much cheaper and safer to manage data and devices on my own, and I have the freedom to add extra features and tools to my security system that we not available through my previous security provider.
 
+![Project Diagram](https://github.com/cu-ecen-aeld/final-project-mskogen/blob/master/Project_Diagram.png)
+
 # Target Build System
 
 For this project I plan to utilize buildroot for building my target image, since I feel most comfortable with using it as a build system.
