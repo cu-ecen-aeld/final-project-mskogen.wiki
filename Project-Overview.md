@@ -39,3 +39,5 @@ Snoop Application containing support scripts and middleware software at [mskogen
 Camera sensor image and software support (open-source through Espressif) at [espressif/esp-who](https://github.com/espressif/esp-who)
 
 # Schedule Page
+
+Shared schedule wiki page located at [mskogen/final-project-assignment-mskogen](https://github.com/users/mskogen/projects/1)
