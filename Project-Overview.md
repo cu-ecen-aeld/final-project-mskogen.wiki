@@ -4,3 +4,38 @@ The final project I have chosen involves an independent collection system which 
 
 My main motivation for this project is that I am tired of paying security providers, like ADT, for home security support and storage. Personal storage devices have become increasingly less expensive over the years and there are many cloud providers that also provide cheap data storage. With my experience using embedded systems it seems much cheaper and safer to manage data and devices on my own, and I have the freedom to add extra features and tools to my security system that we not available through my previous security provider.
 
+# Target Build System
+
+For this project I plan to utilize buildroot for building my target image, since I feel most comfortable with using it as a build system.
+
+# Hardware Platform
+
+I have chosen the BeagleBone Black (rev C) as my hardware platform and target for my collection system. It should be able to support the connections I require for the execution of my system and is a fairly user-friendly platform.
+
+# Open Source Projects Used
+
+The camera hardware I am utilizing for this project is an Espressif sensor designed by the company Espressif Systems. I will be utilizing their open-source repository to run the camera system. They have a MIT license associated with their repository [here](https://github.com/espressif/esp-who).
+
+# Previously Discussed Content
+
+I expect to utilize QEMU for initial and incremental testing for the various software components of my project.
+
+# New Content
+
+A large portion of my project will be new content. Efficient external data storage involves the use of block device drivers, which we have briefly covered and are similar to character device drivers but better for performance and copying large amounts of memory. I am developing middleware that bridges the connection between the camera sensor and the external storage device. The idea is that my system will require no human interaction for the collection period (other than starting the system) and when collection is complete, I can disconnect the storage device from the target processor and plug it into a machine that can be used for additional data processing.
+
+My camera sensor runs on a separate development board so it will require its own power and software image (provided through open-source Espressif project), meaning that I will have to implement an efficient way to receive the image data on my target processor and some way of controlling the camera sensor through some form of remote communication.
+
+# Shared Material
+
+I don't plan to leverage any code from previous courses, but I plan to utilize a lot of the concepts and tools taught in the Principles of Embedded Software course (ECEN 5813). Particularly the communication protocols related to I2C, SPI, and UART.
+
+# Source Code Organization
+
+Buildroot Repository will be hosted at [cu-ecen-aeld/final-project-mskogen](https://github.com/cu-ecen-aeld/final-project-mskogen)
+
+Snoop Application containing support scripts and middleware software at [mskogen/snoop](https://github.com/mskogen/snoop)
+
+Camera sensor image and software support (open-source through Espressif) at [espressif/esp-who](https://github.com/espressif/esp-who)
+
+# Schedule Page
