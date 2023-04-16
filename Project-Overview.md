@@ -16,7 +16,9 @@ I have chosen the BeagleBone Black (rev C) as my hardware platform and target fo
 
 # Open Source Projects Used
 
-The camera hardware I am utilizing for this project is an Espressif sensor designed by the company Espressif Systems. I will be utilizing their open-source repository to run the camera system. They have a MIT license associated with their repository [here](https://github.com/espressif/esp-who).
+The camera hardware I am utilizing for this project is an Espressif sensor designed by the company Espressif Systems. I will be utilizing their open-source repository to run the camera system. They have a MIT license associated with their repositories. Multiple of their open-source repositories will be utilized including their documentation, API, and camera component applications.
+
+Camera sensor Documentation (open-source through Espressif) at [espressif/esp-who](https://github.com/espressif/esp-who)
 
 # Previously Discussed Content
 
@@ -38,7 +40,9 @@ Buildroot Repository will be hosted at [cu-ecen-aeld/final-project-mskogen](http
 
 Snoop Application containing support scripts and middleware software at [mskogen/snoop](https://github.com/mskogen/snoop)
 
-Camera sensor image and software support (open-source through Espressif) at [espressif/esp-who](https://github.com/espressif/esp-who)
+Camera sensor API support (open-source through Espressif) at [espressif/esp-idf](https://github.com/espressif/esp-idf)
+
+Camera sensor software driver (open-source through Espressif) at [espressif/esp32-camera](https://github.com/espressif/esp32-camera)
 
 # Schedule Page
 
