@@ -51,7 +51,7 @@ Buildroot Repository will be hosted at [cu-ecen-aeld/final-project-mskogen](http
 
 Snoop Application containing support scripts and middleware software at [mskogen/snoop](https://github.com/mskogen/snoop)
 
-Camera sensor API support (open-source through Espressif) at [espressif/esp-idf](https://github.com/espressif/esp-idf)
+Camera sensor API support (open-source through Espressif) at [mskogen/esp-idf](https://github.com/mskogen/esp-idf) forked from [espressif/esp-idf](https://github.com/espressif/esp-idf)
 
 Camera sensor software driver (open-source through Espressif) at [espressif/esp32-camera](https://github.com/espressif/esp32-camera)
 
