@@ -1,8 +1,19 @@
 # Overview
 
-The final project I have chosen involves an independent collection system which will be able to record and store video data to a detachable storage device. These types of tools are very common these days, especially from the perspective of security. Third part security systems are often expensive for what tey provide and are limited by the type of features they can provide to millions of customers. By creating my own, personalized collection system, I have the flexibility to select what devices I want to use and features that I want to add. Storing data to a localized, detachable storage device enhances the security of the system where the data is maintained by myself and doesn't need to be offloaded to external servers that could be susceptible to breaches. My system will not be completely insusceptible to attacks, but maintenance, improvement, and management will all be within my control.
+The final project I have chosen involves an independent collection system which will be able to record and store video data to a detachable storage device. These types of systems are very common, especially with their use for security systems. Third party security systems are often expensive for what they provide and are limited by the type of features they can provide as it has to work for thousands of customers. By creating my own, personalized collection system, I have the flexibility to select what devices I want to use and features that I want to add. Storing data to a localized, detachable storage device enhances the security of the system where the data is maintained by myself and doesn't need to be offloaded to external servers that could be susceptible to breaches. My system will not be completely insusceptible to attacks, but maintenance, improvement, and management will all be within my control.
+
+## Motivation
 
 My main motivation for this project is that I am tired of paying security providers, like ADT, for home security support and storage. Personal storage devices have become increasingly less expensive over the years and there are many cloud providers that also provide cheap data storage. With my experience using embedded systems it seems much cheaper and safer to manage data and devices on my own, and I have the freedom to add extra features and tools to my security system that we not available through my previous security provider.
+
+## Goals
+
+* Create a standalone system that can run autonomously after startup
+* Enhance experience building custom target images through Buildroot
+* Develop a system that effectively captures video data and stores it for later use or analysis
+* Expand knowledge and experience with using the BeagleBone Black development platform
+
+## Block Diagram
 
 ![Project Diagram](https://github.com/cu-ecen-aeld/final-project-mskogen/blob/master/Project_Diagram.png)
 
