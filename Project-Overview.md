@@ -47,13 +47,20 @@ I don't plan to leverage any code from previous courses, but I plan to utilize a
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at [cu-ecen-aeld/final-project-mskogen](https://github.com/cu-ecen-aeld/final-project-mskogen)
+### Buildroot Repository Source Code
 
-Snoop Application containing support scripts and middleware software at [mskogen/snoop](https://github.com/mskogen/snoop)
+* Buildroot Repository will be hosted at [cu-ecen-aeld/final-project-mskogen](https://github.com/cu-ecen-aeld/final-project-mskogen)
 
-Camera sensor API support (open-source through Espressif) at [mskogen/esp-idf](https://github.com/mskogen/esp-idf) forked from [espressif/esp-idf](https://github.com/espressif/esp-idf)
+### Middleware Application Source Code
 
-Camera sensor software driver (open-source through Espressif) at [espressif/esp32-camera](https://github.com/espressif/esp32-camera)
+* Snoop Application containing support scripts and middleware software at [mskogen/snoop](https://github.com/mskogen/snoop)
+
+### Camera Sensor Source Code
+
+* Camera sensor driver (open-source through Espressif) at [espressif/esp32-camera](https://github.com/espressif/esp32-camera)
+* ESP Development Framework v4.4.4 (open-source through Espressif) at [espressif/esp-idf](https://github.com/espressif/esp-idf)
+* Camera sensor API support (open-source through Espressif) at [mskogen/esp-who](https://github.com/mskogen/esp-who) forked from [espressif/esp-who](https://github.com/espressif/esp-who)
+     * Custom application uploaded to ESP32-S3-EYE created under examples/video_stream
 
 # Schedule Page
 
