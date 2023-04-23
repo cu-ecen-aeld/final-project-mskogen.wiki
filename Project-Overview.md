@@ -33,7 +33,7 @@ Camera sensor Documentation (open-source through Espressif) at [espressif/esp-wh
 
 # Previously Discussed Content
 
-I expect to utilize QEMU for initial and incremental testing for the various software components of my project.
+My middleware application will utilize the daemon and syslog architecture from our aesdsocket application as the initial design for my Snoop application (middleware application). It will log to a file on the external hard drive much like the writer program works from Assignment 2. I expect to utilize QEMU for initial and incremental testing for the various software components of my project.
 
 # New Content
 
