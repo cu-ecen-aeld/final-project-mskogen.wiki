@@ -31,13 +31,19 @@ The video demonstrates:
 My most difficult challenges were:
 
 * Learning the EspressIf Development framework and how to build custom images and flash them to the development board.
+   * Very little documentation and framework is not very user friendly. Required playing with a lot of example images and consulting online forums.
 * Troubleshooting timing and performance differences between test computer and target computer.
+   * Triggering camera sensor over a wireless connection is not ideal for timing and I noticed a lot of dropped frames when trying to trigger at a higher frequency
 * Limitations due to system design and hardware.
+   * Using a ~$40 camera sensor board and the BeagleBone Black works well enough to get useful data, but more processing power and better sensor hardware would provide huge improvements in image quality, speed, and efficiency.
 
 ## Lessons Learned
 
 The most important lessons learned from this project are:
 
 * Timing is crucial when it comes to collection and post-processing of image data
+    * Wireless image collection is not ideal. Next time I would like to setup a wired trigger connection and rely on a wired connection to save image data and only utilize wireless transport for post-processing needs. My camera sensor had a very poor network connection which made reliable image collection tough to fine tune.
 * The HTTP protocol is a very useful form of wireless and IoT communication
+    * I knew nothing useful about the HTTP communication protocol before and now I can appreciate the usefulness of having a customizable network command/response protocol. There is a lot of useful packet data that goes back and forth between server and client to synchronize both ends. 
 * Applications can execute quite differently depending on system architecture and toolchain
+    * I attempted to get onboard video processing working for parsing image data into useful MP4 video using ffmpeg. It takes a lot to fine tune a tool like that and I had several issues integrating my working video processing onto the BeagleBone Black. Especially due to my application using the `system()` call which was behaving very differently on my development computer than it was on my target computer. I think a next step I would look into if I had more time would be to use gstreamer for video processing on the fly.
