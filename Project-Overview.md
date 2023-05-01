@@ -1,6 +1,8 @@
 # Overview
 
-The final project I have chosen involves an independent collection system which will be able to record and store video data to a detachable storage device. These types of systems are very common, especially with their use for security systems. Third party security systems are often expensive for what they provide and are limited by the type of features they can provide as it has to work for thousands of customers. By creating my own, personalized collection system, I have the flexibility to select what devices I want to use and features that I want to add. Storing data to a localized, detachable storage device enhances the security of the system where the data is maintained by myself and doesn't need to be offloaded to external servers that could be susceptible to breaches. My system will not be completely insusceptible to attacks, but maintenance, improvement, and management will all be within my control.
+The final project I have chosen involves an independent collection system which will be able to record and store camera data to a detachable storage device. These types of systems are very common, especially with their use for security systems. Third party security systems are often expensive for what they provide and are limited by the type of features they can provide as it has to work for thousands of customers. By creating my own, personalized collection system, I have the flexibility to select what devices I want to use and features that I want to add. Storing data to a localized, detachable storage device enhances the security of the system where the data is maintained by myself and doesn't need to be offloaded to external servers that could be susceptible to breaches. My system will not be completely insusceptible to attacks, but maintenance, improvement, and management will all be within my control.
+
+My camera sensor hosts camera data through a HTTP server. Clients can connect to the HTTP stream or make individual GET requests to capture individual images. My middleware application, Snoop, takes advantage of the individual requests to capture image data at a custom rate, 15Hz by default. Image data is collected by the middleware application running on a BeagleBone Black target development board and stores data to a locally mounted storage device which is mounted through a usb-storage connection.
 
 ## Motivation
 
@@ -10,7 +12,7 @@ My main motivation for this project is that I am tired of paying security provid
 
 * Create a standalone system that can run autonomously after startup
 * Enhance experience building custom target images through Buildroot
-* Develop a system that effectively captures video data and stores it for later use or analysis
+* Develop a system that effectively captures camera data and stores it for later use or analysis
 * Expand knowledge and experience with using the BeagleBone Black development platform
 
 ## Block Diagram
@@ -37,9 +39,9 @@ My middleware application will utilize the daemon and syslog architecture from o
 
 # New Content
 
-A large portion of my project will be new content. Efficient external data storage involves the use of block device drivers, which we have briefly covered and are similar to character device drivers but better for performance and copying large amounts of memory. I am developing middleware that bridges the connection between the camera sensor and the external storage device. The idea is that my system will require no human interaction for the collection period (other than starting the system) and when collection is complete, I can disconnect the storage device from the target processor and plug it into a machine that can be used for additional data processing.
+A large portion of my project will be new content. Efficient external data storage involves the use of block device drivers, which we have briefly covered and are similar to character device drivers but better for performance and copying large amounts of memory. I will do my best to integrate Linux kernel provided drivers before having to implement my own from scratch. I am developing middleware that bridges the connection between the camera sensor and the external storage device. The idea is that my system will require no human interaction for the collection period (other than starting the system) and when collection is complete, I can disconnect the storage device from the target processor and plug it into a machine that can be used for additional data processing.
 
-My camera sensor runs on a separate development board so it will require its own power and software image (provided through open-source Espressif project), meaning that I will have to implement an efficient way to receive the image data on my target processor and some way of controlling the camera sensor through some form of remote communication.
+My camera sensor runs on a separate development board so it will require its own power and software image (provided through open-source Espressif project), meaning that I will have to implement an efficient way to send the image data to my target processor and some way of controlling the camera sensor through some form of communication.
 
 # Shared Material
 
