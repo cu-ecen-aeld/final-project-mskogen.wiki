@@ -67,3 +67,7 @@ I don't plan to leverage any code from previous courses, but I plan to utilize a
 # Schedule Page
 
 Shared schedule wiki page located at [mskogen/final-project-assignment-mskogen](https://github.com/users/mskogen/projects/1)
+
+# Student Video Demos
+
+Link to [Matthew's-Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-mskogen/wiki/Matthew's-Final-Project-Video) wiki
