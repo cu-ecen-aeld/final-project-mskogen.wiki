@@ -70,4 +70,4 @@ Shared schedule wiki page located at [mskogen/final-project-assignment-mskogen](
 
 # Student Video Demos
 
-Link to [Matthew's-Final-Project-Video](https://drive.google.com/file/d/1eZ-lVoWjR9WRHfWUO68eBBzME8bnW5Ok/view?usp=sharing)
+Link to [Matthew's-Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-mskogen/wiki/Matthew's-Final-Project-Video) wiki (see Video Outline for link to video)
