@@ -17,7 +17,7 @@ This was a solo project, so all contributions were my own. My contributions incl
 
 # Video Outline
 
-Link to video: [TODO Insert here]
+Link to video [here](https://drive.google.com/file/d/1eZ-lVoWjR9WRHfWUO68eBBzME8bnW5Ok/view?usp=sharing)
 
 The video demonstrates:
 
